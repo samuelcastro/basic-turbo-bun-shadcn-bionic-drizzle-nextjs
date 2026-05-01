@@ -1,0 +1,12 @@
+{
+	"$schema": "https://biomejs.dev/schemas/2.4.10/schema.json",
+	"root": false,
+	"extends": ["@workspace/biome-config/next-js"],
+	"linter": {
+		"rules": {
+			"a11y": {
+				"noAutofocus": "warn"
+			}
+		}
+	}
+}
